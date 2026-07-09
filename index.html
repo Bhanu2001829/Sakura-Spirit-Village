@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>🌸 Sakura Spirit Village</title>
+<link rel="stylesheet" href="style.css" />
+
+<!-- Import map: lets us use "three" as a bare specifier in our modules,
+     pulling the library straight from a CDN. No npm install needed. -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+
+  <div id="loading-screen">
+    <div class="loading-content">
+      <div class="loading-fox">🦊</div>
+      <div class="loading-text">Waking the forest spirits...</div>
+    </div>
+  </div>
+
+  <div id="ui-overlay">
+    <div id="quest-box">
+      <span class="quest-title">🌸 Lost Spirits</span>
+      <span id="quest-count">0 / 5</span>
+    </div>
+    <div id="hint-box">WASD / Arrows to move &nbsp;•&nbsp; Walk into glowing spirits to collect them &nbsp;•&nbsp; E for Spirit Sense</div>
+  </div>
+
+  <div id="bloom-message" class="hidden">
+    <h1>🌸 The Sakura Tree Blooms 🌸</h1>
+    <p>The village remembers how to be beautiful again.</p>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
